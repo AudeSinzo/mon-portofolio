@@ -1,0 +1,29 @@
+header,main{
+    width: 1400px;
+}
+img{
+    height: 600px;
+    position : relative
+}
+h1{
+    color: #efefef;
+    font-size: 50px;
+    font-weight: bold;
+}
+h2{
+    color: #efefef;
+    font-size: 40px;
+    font-weight: bold;
+}
+.text-over{
+    position: absolute;
+    left: 50%;
+    top:45%;
+    transform: translate(-50%,-50%);
+}
+.text-over2{
+    position: absolute;
+    left: 52%;
+    top: 58%;
+    transform: translate(-50%,-50%);
+}

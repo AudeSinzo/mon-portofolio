@@ -1,0 +1,58 @@
+/*PERSONNALISATION DES LIENS*/
+a:hover{
+    border-bottom: solid 2px;
+    font-weight: bold;
+}
+/*PERSONNALISATION PAGE SERVICES*/
+
+.banner{
+    height: 30%;
+
+}
+h2{
+    font-size: 25px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+p{
+    display: flex;
+    justify-content: space-evenly;
+}
+.services{
+    border-bottom: solid 3px  rgb(67, 141, 244);
+    
+}
+.cards{
+    display: flex;
+    justify-content: center;
+}
+/*MISE EN PAGE DU FOOTER*/
+h4{
+    font-size: 15px;
+    
+}
+
+footer{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: nowrap;
+    align-items: center;
+    background-color: #000;
+    color: #efefef;
+    font-size: 12px;
+    padding: 15px;
+}
+ul{
+    list-style: none;
+    padding: 0px;
+}
+/*MISE EN PAGE DES RESEAUX SOCIAUX*/
+i{ 
+    font-size: 15px;
+    color: #adb5bd
+}
+
+

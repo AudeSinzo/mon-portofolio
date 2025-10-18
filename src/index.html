@@ -13,10 +13,8 @@
         <nav class="navbar navbar-expand-lg bg-dark text-light">
         <div class="container">
         <a class="navbar-brand text-light">JOHN DOE</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="fas fa-bars"></i>
-        </button>
         <div class="collapse navbar-collapse" id="navbarResponsive">
+            <!-- LIENS DES PAGES DANS LA NAV BAR -->
          <ul class="navbar-nav ms-auto">
             <li class="nav-item mx-10mx-lg-1"><a class="nav-link py-2 px-0-lg-2 text-light" aria-current="page" href="#">HOME</a></li>
             <li class="nav-item mx-10mx-lg-1"><a class="nav-link py-2 px-0-lg-2 text-light" href="#">SERVICES</a></li>
@@ -29,16 +27,17 @@
 </nav>
     </header>
 <!--CONTENUE PRINCIPAL PAGE D'ACCUEIL-->
-<body>
 <main>
     <div>
     <img src="./assets/images/hero-bg.jpg" class="min-vw-100" class="min-vh-100" alt="Jonh Doe developpeur web" >
     <h1 class="text-over">Bonjour je suis John Doe</h1>
     <h2 class="text-over2">Developpeur web full stack</h2>
+    <button type="button" class="btn btn-danger">En savoir plus</button>
+
     </div>
     <!--PRESENTATION DE JOHN DOE-->
     <section class="experience">
-    <span class="border border-top-0"></span>
+    <div class="shadow-lg p-3 mb-5 bg-body rounded" style="width: 50%;" style="height: 50%;">
     <div class="presentation">
         <h3>A propos</h3>
         <img class="john" src="./assets/images/john-doe-about.jpg" alt="jonh Doe a son bureau">
@@ -50,40 +49,54 @@
 <!-- PRESENTATIONS DE SES COMPETENCES AVEC PROGRESS BAR-->
  <div class="competences">
         <h3>Mes Compétences</h3>
+        <!-- HTML-->
         <article>HTML 90%</article>
     <div class="progress">
          <div class="progress-bar bg-danger" role="progressbar" aria-label="Danger example" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
+    &nbsp;
+        <!-- CSS3-->
         <article>CSS3 80%</article>
         <div class="progress">
     <div class="progress-bar bg-info" role="progressbar" aria-label="Info example" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
+    &nbsp;
+    <!-- JAVASCRIPT-->
         <article>JAVASCRIPT 70%</article>
         <div class="progress">  
     <div class="progress-bar bg-warning" role="progressbar" aria-label="Warning example" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
+    &nbsp;
+    <!-- PHP-->
         <article>PHP 60%</article>
     <div class="progress">
     <div class="progress-bar bg-success" role="progressbar" aria-label="Success example" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
+    &nbsp;
+    <!-- REACT-->
          <article>REACT 50%</article>
     <div class="progress">
     <div class="progress-bar " role="progressbar" aria-label="Success example" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
     </div>
+    </div>
     </section>
     </main>
+    <!-- PIED DE PAGE-->
 <footer>
+    <!-- COORDONEES DE JOHN DOE -->
     <section class="info">
     <h4>John Doe</h4>
     <article>40 rue Laure Diebold</article>
     <article>69009 Lyon, France</article>
     <article> 10 20 30 40 50</article>
-    <article>john.doe@gmail.com</article>
+    <article>john.doe@gmail.com</article><br>
+    <!-- RESEAUX SOCIAUX-->
     <i class="fa-brands fa-github"></i>
     <i class="fa-brands fa-twitter"></i>
     <i class="fa-brands fa-linkedin"></i>
     </section>
+    <!-- LES DIFFERENTS LIENS UTILES-->
 <section>
     <h4>Liens utiles</h4>
     <ul>
@@ -94,18 +107,16 @@
     <li><a>Mentions légales</a></li>
     </ul>
     </section>
-<section>
+    <!-- REALISATIONS-->
+<section class="realisations">
     <h4>Mes dernieres réalisations</h4>
-    <article>fresh Food</article>
+    <article>Fresh Food</article>
     <article>Restaurant Akira</article>
     <article>Espace bien être</article>
     <article>SEO</article>
-     <article>Création d'une API</article>
-      <article>Maquette d'un site</article>
+    <article>Création d'une API</article>
+    <article>Maquette d'un site</article>
     </section>
-
 </footer>
-
-</body>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
 </html>

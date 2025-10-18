@@ -1,10 +1,14 @@
-header,main{
-    width: 1400px;
+/*PERSONNALISATION DES LIENS*/
+a:hover{
+    border-bottom: solid 2px;
+    font-weight: bold;
 }
+/*MISE EN PAGE DE L'IMAGE PRINCIPALE*/
 img{
     height: 600px;
     position : relative
 }
+/*TITRES PRINCIPAUX*/
 h1{
     color: #efefef;
     font-size: 50px;
@@ -15,6 +19,7 @@ h2{
     font-size: 40px;
     font-weight: bold;
 }
+/*MISE EN PAGE DES TITRES PRINCIPAUX*/
 .text-over{
     position: absolute;
     left: 50%;
@@ -27,24 +32,62 @@ h2{
     top: 58%;
     transform: translate(-50%,-50%);
 }
+/*MISE EN PAGE DU CONTENU PRINCIPAL*/
 h3{
+    font-size: 20px;
     font-weight: bold;
-    border-bottom: solid 3px  rgb(67, 67, 211);
+    border-bottom: solid 3px  rgb(67, 141, 244);
+    padding-bottom: 10px;
   
 }
 .john{
-    width: 400px;
-    height: 200px;
+    width: 350px;
+    height: 150px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
-.presentation{
-    float: left;
-    width: 30%;
-    height: 300px;
-    padding: 5px;
+.experience{
+   margin-top: 20px;
+   display: flex;
+   width: 100%;
+   height: 400px;
+   justify-content: center;
+   gap: 20px;
+   
+}
+.presentation{ 
+    font-size: 12px;
+    width: 25%;
 }
 .competences{
-    float: right;
-    width: 20% ;
-    height: 300px;
-    padding: 5px;
+    width: 380px;
+    font-size:15px;
+}
+/*MISE EN PAGE DU FOOTER*/
+h4{
+    font-size: 15px;
+    
+}
+.info{
+    padding-bottom: 20px;
+}
+footer{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    align-items: center;
+    background-color: #000;
+    color: #efefef;
+    font-size: 10px;
+    padding: 15px;
+}
+ul{
+    list-style: none;
+    padding: 0px;
+}
+/*MISE EN PAGE DES RESEAUX SOCIAUX*/
+i{
+    
+    font-size: 12px;
 }

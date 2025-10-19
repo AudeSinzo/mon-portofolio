@@ -34,7 +34,14 @@ p{
 .cards{
     margin-left: 100px;
     display: flex;
+    justify-content: center;
     padding-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.card:hover{
+    background-color: #efefef;
+    box-shadow: 1px 1px 1px 1px;
 }
 .card-img-top{
     
@@ -75,4 +82,13 @@ i{
     color: #adb5bd
 }
 
+/*PERSONNALISATION DES BOUTONS PAGE PORTFOLIO*/
 
+.btn{
+margin-left: 100px;
+gap: 10px;
+margin-bottom: 10px;
+}
+.btn:hover{
+    background-color: #538de4;
+}

@@ -4,13 +4,14 @@ a:hover{
     font-weight: bold;
 }
 /*PERSONNALISATION PAGE SERVICES*/
-
+/*BIANNIERES*/
 .banner{
     height: 30%;
 
 }
+/*PERSONNALISATION TITRES PRINCIPAL ET PARAGRAPHE*/
 h2{
-    font-size: 25px;
+    font-size: 30px;
     font-weight: bold;
     display: flex;
     justify-content: center;
@@ -19,19 +20,38 @@ h2{
 p{
     display: flex;
     justify-content: space-evenly;
+    text-align:center;
+    font-size: 12px;
 }
+/*PERSONNALISATION BORDURE SEPARATRICE*/
 .services{
-    border-bottom: solid 3px  rgb(67, 141, 244);
-    
+    margin-bottom: 50px;
+    border-bottom: solid 4px  rgb(15, 119, 222);
+    margin-right: 450px;
+    margin-left: 450px;
 }
+/*PERSONNALISATION DES CARDS ET TIRTRE*/
 .cards{
+    margin-left: 100px;
     display: flex;
-    justify-content: center;
+    padding-bottom: 15px;
 }
+.card-img-top{
+    
+    margin-left: 100px;
+    padding: 10px;
+    width: 70px;
+    height: 70px;
+}
+h5{
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
 /*MISE EN PAGE DU FOOTER*/
 h4{
-    font-size: 15px;
-    
+    font-size: 15px; 
 }
 
 footer{

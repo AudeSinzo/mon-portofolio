@@ -100,6 +100,16 @@ ul{
 /*MISE EN PAGE DES RESEAUX SOCIAUX*/
 i{ 
     font-size: 15px;
-    color: #adb5bd
+    color: #adb5bd;
 }
 
+ main{
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style :normal;
+}
+h1 h2 h3 {
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}

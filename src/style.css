@@ -1,7 +1,15 @@
+ /*Apply styles starting from medium devices and up to extra large devices*/
+@media (min-width: 768px) and (max-width: 1400px) {}
+
 /*PERSONNALISATION DES LIENS*/
 a:hover{
     border-bottom: solid 2px;
-    font-weight: bold;
+    font-weight: bold; 
+    color: #efefef;
+}
+.link{
+    text-decoration: none;
+    color: #efefef;
 }
 /*PERSONNALISATION PAGE SERVICES*/
 /*BIANNIERES*/
@@ -125,8 +133,25 @@ h3{
     font-size: 30px;
     font-weight: bold;
     padding-bottom: 10px;
-    border-bottom: solid 3px  rgb(67, 141, 244);
+    border-bottom: solid 4px  rgb(67, 141, 244);
 }
 h4{
     font-size: 15px;
+}
+
+/*PERSONNALISATION PAGE MENTIONS LEGALES*/
+
+.mentions{
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    border-bottom: solid 4px  rgb(67, 141, 244);
+    width: 400px;
+    margin-left: 450px;
+}
+
+.accordion{
+    margin-left: 200px;
+
 }

@@ -1,7 +1,15 @@
+ /*Apply styles starting from medium devices and up to extra large devices*/
+@media (min-width: 768px) and (max-width: 1400px) {}
+
 /*PERSONNALISATION DES LIENS*/
 a:hover{
     border-bottom: solid 2px;
     font-weight: bold;
+    color: #efefef;
+}
+.link{
+    text-decoration: none;
+    color: #efefef;
 }
 /*MISE EN PAGE DE L'IMAGE PRINCIPALE*/
 img{
@@ -43,7 +51,7 @@ button{
 h3{
     font-size: 20px;
     font-weight: bold;
-    border-bottom: solid 3px  rgb(67, 141, 244);
+    border-bottom: solid 4px  rgb(67, 141, 244);
     padding-bottom: 10px;
   
 }
@@ -94,5 +102,4 @@ i{
     font-size: 15px;
     color: #adb5bd
 }
-
 

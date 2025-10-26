@@ -44,9 +44,10 @@ button{
 .text-over2{
     position: absolute;
     left: 52%;
-    top: 58%;
+    top: 60%;
     transform: translate(-50%,-50%);
 }
+
 /*MISE EN PAGE DU CONTENU PRINCIPAL*/
 h3{
     font-size: 20px;
